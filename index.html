@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Royal for Decoration &amp; Accessories - استيراد وتوريد مستلزمات الديكور والتشطيبات في مصر">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Royal for Decoration &amp; Accessories</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+/* Layout: black header + hero band, off-white catalogue grouped by product family, black contact band. Single deliberate Black & Gold look. */
+:root{
+  --ink:#0f0e0c;        /* near-black, warm */
+  --ink-2:#1b1915;
+  --ink-line:#2e2a22;
+  --gold:#c8a24a;
+  --gold-soft:#e3c983;
+  --paper:#f7f4ee;      /* off-white */
+  --card:#ffffff;
+  --text:#1d1b17;
+  --muted:#6c665b;
+  --line:#e4ddcf;
+  --wa:#1f9d55;
+  --display:"El Messiri", "IBM Plex Sans Arabic", Georgia, serif;
+  --body:"IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --gutter-l:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+  --wrap:1160px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.25;text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 var(--body);padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-ghost{border-color:var(--gold);color:var(--gold-soft);background:transparent}
+.btn-ghost:hover{background:var(--gold);color:var(--ink)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(1.08)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--ink);border-bottom:1px solid var(--ink-line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-inline-end:auto}
+.brand svg{width:34px;height:34px}
+.brand b{font:700 22px/1 var(--display);letter-spacing:.12em;color:var(--gold)}
+.brand small{display:block;font:500 11px/1.3 var(--body);color:#bdb5a4;letter-spacing:.04em}
+.links{display:flex;gap:22px}
+.links a{color:#e9e3d6;text-decoration:none;font-size:15px}
+.links a:hover{color:var(--gold-soft)}
+.lang{background:transparent;border:1px solid var(--ink-line);color:var(--gold-soft);font:600 14px/1 var(--body);padding:9px 14px;border-radius:999px;cursor:pointer}
+.lang:hover{border-color:var(--gold)}
+@media (max-width:760px){.links{display:none}.brand small{display:none}}
+
+/* Hero */
+.hero{background:var(--ink);color:#f2ede3;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding-block:72px 80px}
+.eyebrow{font-size:13px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;font-weight:600}
+[dir=rtl] .eyebrow{letter-spacing:0}
+.hero h1{font-size:clamp(34px,5.2vw,58px);color:#fff;margin-block:14px 18px}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:#cfc7b6;font-size:18px;max-width:56ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.route{border:1px solid var(--ink-line);border-radius:18px;padding:26px;background:var(--ink-2)}
+.route h3{font-size:15px;color:var(--gold-soft);font-family:var(--body);font-weight:600;margin-bottom:18px}
+.route ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.route li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding-block:12px;position:relative}
+.route li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:16px;top:44px;bottom:-8px;width:1px;background:var(--ink-line)}
+.route .dot{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 14px/1 var(--body)}
+.route b{display:block;color:#fff;font-weight:600}
+.route span{color:#a9a190;font-size:14px}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;padding-block:48px 56px;gap:36px}}
+
+/* Sections */
+section{padding-block:80px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px)}
+.sec-head p{color:var(--muted);max-width:60ch}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about-text{display:grid;gap:16px;font-size:17px;max-width:62ch}
+.vm{display:grid;gap:16px}
+.vm div{border-inline-start:3px solid var(--gold);padding:6px 20px}
+.vm h3{font-size:20px;margin-bottom:4px}
+.vm p{color:var(--muted)}
+.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.client{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:6px}
+.client svg{width:28px;height:28px;color:var(--gold)}
+.client b{font-weight:600}
+.client span{color:var(--muted);font-size:14px}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}.clients{grid-template-columns:1fr}}
+
+/* Products */
+#products{background:#efeae0;border-block:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px}
+.search{flex:1 1 260px;min-width:0;position:relative}
+.search input{width:100%;font:500 15px var(--body);padding:12px 16px;padding-inline-start:42px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text)}
+.search svg{position:absolute;inset-inline-start:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 14px/1 var(--body);padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--gold-soft);border-color:var(--ink)}
+.family{margin-top:40px}
+.family:first-of-type{margin-top:0}
+.fam-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.fam-head .ic{width:46px;height:46px;border-radius:12px;background:var(--ink);display:grid;place-items:center;flex:none}
+.fam-head .ic svg{width:26px;height:26px;color:var(--gold)}
+.fam-head h3{font-size:22px}
+.fam-head p{color:var(--muted);font-size:14px}
+.fam-head .count{margin-inline-start:auto;color:var(--muted);font-size:13px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.item h4{margin:0;font:600 16px/1.45 var(--body)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;line-height:1;padding:6px 9px;border-radius:999px;background:#f4efe3;color:#6a5422;font-variant-numeric:tabular-nums}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.price{font-size:13px;color:var(--muted)}
+.add{font:600 13px/1 var(--body);padding:9px 12px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.add:hover{background:var(--ink);color:var(--gold-soft)}
+.add.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--card);border-radius:14px;border:1px dashed var(--line)}
+
+/* Contact */
+#contact{background:var(--ink);color:#e9e3d6}
+#contact .sec-head p{color:#a9a190}
+#contact h2{color:#fff}
+.c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.c-card{border:1px solid var(--ink-line);background:var(--ink-2);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.c-card h3{font:600 15px/1.3 var(--body);color:var(--gold-soft);display:flex;align-items:center;gap:10px}
+.c-card h3 svg{width:20px;height:20px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:8px;border-bottom:1px solid var(--ink-line)}
+.line:last-of-type{border-bottom:0}
+.val{font:600 19px/1.3 var(--body);color:#fff;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;user-select:all;overflow-wrap:anywhere;min-width:0}
+.val.small{font-size:16px}
+.acts{display:flex;gap:6px;flex:none}
+.mini{font:500 12px/1 var(--body);padding:8px 10px;border-radius:999px;border:1px solid var(--ink-line);background:transparent;color:#e9e3d6;cursor:pointer;text-decoration:none;white-space:nowrap}
+.mini:hover{border-color:var(--gold);color:var(--gold-soft)}
+.mini.wa{border-color:var(--wa);color:#7fe0a8}
+.addr{color:#fff;font-size:17px}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:960px){.c-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.c-grid{grid-template-columns:1fr}}
+
+footer{background:#080807;color:#8f877a;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:22px}
+
+/* Quote bar + drawer */
+.qbar{position:fixed;inset-inline-end:max(18px, env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.qbar .n{background:var(--ink);color:var(--gold-soft);border-radius:999px;min-width:24px;height:24px;display:inline-grid;place-items:center;font-size:13px;padding:0 6px}
+.shade{position:fixed;inset:0;background:rgba(10,9,8,.55);z-index:70}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(420px,100%);background:var(--paper);z-index:80;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.d-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;background:var(--ink);color:#fff}
+.d-head h3{font-size:20px}
+.x{background:transparent;border:0;color:var(--gold-soft);font-size:26px;line-height:1;cursor:pointer;padding:4px 8px}
+.d-body{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:10px;align-content:start}
+.q-item{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.q-item span{font-weight:500;min-width:0}
+.q-item input{width:84px;font:500 14px var(--body);padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--text)}
+.q-item button{background:transparent;border:0;color:var(--muted);cursor:pointer;font-size:20px;line-height:1}
+.d-foot{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.d-foot label{font-size:13px;color:var(--muted)}
+.d-foot textarea{width:100%;min-height:64px;font:15px var(--body);padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical;background:#fff;color:var(--text)}
+.d-foot .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.d-foot .btn{padding:12px 10px;font-size:14px}
+.note{font-size:12px;color:var(--muted)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--gold-soft);padding:10px 18px;border-radius:999px;z-index:90;font-size:14px}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Royal">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 29 L8 13 L15 20 L20 9 L25 20 L32 13 L34 29 Z" fill="none" stroke="#c8a24a" stroke-width="2" stroke-linejoin="round"/><path d="M7 33h26" stroke="#c8a24a" stroke-width="2" stroke-linecap="round"/></svg>
+      <span><b>ROYAL</b><small data-i18n="tagline"></small></span>
+    </a>
+    <nav class="links">
+      <a href="#about" data-i18n="nav_about"></a>
+      <a href="#products" data-i18n="nav_products"></a>
+      <a href="#contact" data-i18n="nav_contact"></a>
+    </nav>
+    <button class="lang" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow" data-i18n="hero_eyebrow"></div>
+        <h1 data-i18n-html="hero_title"></h1>
+        <p class="lead" data-i18n="hero_lead"></p>
+        <div class="cta">
+          <a class="btn btn-gold" href="#products" data-i18n="hero_cta1"></a>
+          <a class="btn btn-ghost" href="https://wa.me/201104858994" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+            <span data-i18n="hero_cta2"></span>
+          </a>
+        </div>
+      </div>
+      <aside class="route" aria-labelledby="routeTitle">
+        <h3 id="routeTitle" data-i18n="route_title"></h3>
+        <ol>
+          <li><span class="dot">1</span><div><b data-i18n="r1_t"></b><span data-i18n="r1_d"></span></div></li>
+          <li><span class="dot">2</span><div><b data-i18n="r2_t"></b><span data-i18n="r2_d"></span></div></li>
+          <li><span class="dot">3</span><div><b data-i18n="r3_t"></b><span data-i18n="r3_d"></span></div></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow" data-i18n="about_eyebrow"></div>
+          <h2 style="font-size:clamp(28px,3.6vw,40px);margin-block:10px 20px" data-i18n="about_title"></h2>
+          <div class="about-text">
+            <p data-i18n="about_p1"></p>
+            <p data-i18n="about_p2"></p>
+            <p data-i18n="about_p3"></p>
+          </div>
+        </div>
+        <div class="vm">
+          <div><h3 data-i18n="vision_t"></h3><p data-i18n="vision_d"></p></div>
+          <div><h3 data-i18n="mission_t"></h3><p data-i18n="mission_d"></p></div>
+        </div>
+      </div>
+      <div class="clients">
+        <div class="client"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-7h10v7"/><path d="M7 17h10"/></svg><b data-i18n="c1_t"></b><span data-i18n="c1_d"></span></div>
+        <div class="client"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h16l-1.5-5h-13z"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><b data-i18n="c2_t"></b><span data-i18n="c2_d"></span></div>
+        <div class="client"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg><b data-i18n="c3_t"></b><span data-i18n="c3_d"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow" data-i18n="prod_eyebrow"></div>
+          <h2 style="margin-top:10px" data-i18n="prod_title"></h2>
+        </div>
+        <p data-i18n="prod_lead"></p>
+      </div>
+      <div class="tools">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" autocomplete="off">
+        </label>
+        <div class="chips" id="chips" role="group"></div>
+      </div>
+      <div id="catalog"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow" data-i18n="contact_eyebrow"></div>
+          <h2 style="margin-top:10px" data-i18n="contact_title"></h2>
+        </div>
+        <p data-i18n="contact_lead"></p>
+      </div>
+      <div class="c-grid">
+        <div class="c-card">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-i18n="phones"></span></h3>
+          <div class="line"><span class="val">01066493148</span><span class="acts"><button class="mini" data-copy="01066493148" data-i18n="copy"></button><a class="mini" href="tel:+201066493148" data-i18n="call"></a></span></div>
+          <div class="line"><span class="val">01090492774</span><span class="acts"><button class="mini" data-copy="01090492774" data-i18n="copy"></button><a class="mini" href="tel:+201090492774" data-i18n="call"></a></span></div>
+        </div>
+        <div class="c-card">
+          <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><span data-i18n="whatsapp"></span></h3>
+          <div class="line"><span class="val">01104858994</span><span class="acts"><button class="mini" data-copy="01104858994" data-i18n="copy"></button><a class="mini wa" href="https://wa.me/201104858994" target="_blank" rel="noopener" data-i18n="chat"></a></span></div>
+          <div class="line"><span class="val">01104858996</span><span class="acts"><button class="mini" data-copy="01104858996" data-i18n="copy"></button><a class="mini wa" href="https://wa.me/201104858996" target="_blank" rel="noopener" data-i18n="chat"></a></span></div>
+        </div>
+        <div class="c-card">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="email"></span></h3>
+          <div class="line"><span class="val small">nassernasour@gmail.com</span><span class="acts"><button class="mini" data-copy="nassernasour@gmail.com" data-i18n="copy"></button></span></div>
+          <h3 style="margin-top:6px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-i18n="address"></span></h3>
+          <p class="addr" data-i18n="address_v"></p>
+          <a class="mini" style="align-self:flex-start" href="https://www.google.com/maps/search/?api=1&query=Kafr+El+Basha+El+Marg+Cairo+Egypt" target="_blank" rel="noopener" data-i18n="map"></a>
+        </div>
+      </div>
+      <div class="socials" style="margin-top:24px">
+        <a class="btn btn-ghost" href="https://www.facebook.com/share/1FY37dDZwz/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z"/></svg>Facebook
+        </a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/royal_for_decoration_?fqnt=MWM3eWxoYzZ3b2FzNg==" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Royal for Decoration &amp; Accessories</span>
+    <span data-i18n="footer_note"></span>
+  </div>
+</footer>
+
+<button class="btn btn-gold qbar" id="qbar" type="button" hidden><span data-i18n="quote_btn"></span> <span class="n" id="qn">0</span></button>
+<div class="shade" id="shade" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-labelledby="dTitle" role="dialog" aria-modal="true">
+  <div class="d-head"><h3 id="dTitle" data-i18n="quote_title"></h3><button class="x" id="dClose" type="button" aria-label="Close">×</button></div>
+  <div class="d-body" id="qlist"></div>
+  <div class="d-foot">
+    <label for="qnote" data-i18n="quote_note_l"></label>
+    <textarea id="qnote"></textarea>
+    <div class="two">
+      <a class="btn btn-wa" id="send1" target="_blank" rel="noopener">WhatsApp 1</a>
+      <a class="btn btn-wa" id="send2" target="_blank" rel="noopener">WhatsApp 2</a>
+    </div>
+    <button class="btn btn-ghost" id="copyList" type="button" style="color:var(--ink)" data-i18n="copy_list"></button>
+    <p class="note" data-i18n="quote_hint"></p>
+  </div>
+</aside>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const T = {
+  ar:{
+    tagline:"للديكور والإكسسوارات",
+    nav_about:"من نحن", nav_products:"المنتجات", nav_contact:"تواصل معنا",
+    hero_eyebrow:"استيراد · توريد · تجارة",
+    hero_title:"مستلزمات الديكور والتشطيبات <span>من المصنع إلى موقعك</span>",
+    hero_lead:"رويال شركة متخصصة في استيراد وتوريد مستلزمات الديكور والتشطيبات من الصين، ونوفرها في السوق المصري لتجار الجملة والتجزئة وشركات التشطيبات.",
+    hero_cta1:"تصفح المنتجات", hero_cta2:"اطلب عرض سعر",
+    route_title:"كيف نوفر لك المنتج",
+    r1_t:"الاختيار من المصدر", r1_d:"منتجات مختارة بعناية من موردين في الصين",
+    r2_t:"الاستيراد والتخزين", r2_d:"توفير مستمر في السوق المصري",
+    r3_t:"التوريد لعملائنا", r3_d:"تجار جملة وتجزئة وشركات تشطيبات",
+    about_eyebrow:"من نحن", about_title:"عن رويال",
+    about_p1:"رويال للديكور والإكسسوارات شركة متخصصة في استيراد وتوريد وتجارة مستلزمات الديكور والتشطيبات في السوق المصري.",
+    about_p2:"نركز على تقديم تشكيلة واسعة من المنتجات عالية الجودة، مختارة بعناية لتلبي احتياجات المقاولين والتجار والمتخصصين في مجال البناء والديكور.",
+    about_p3:"من خلال شبكة توريد دولية والتزامنا بالجودة، نهدف إلى تقديم منتجات موثوقة بأسعار تنافسية وخدمة عملاء متميزة.",
+    vision_t:"رؤيتنا", vision_d:"أن نكون من أبرز موردي مستلزمات وإكسسوارات الديكور والتشطيبات في مصر.",
+    mission_t:"رسالتنا", mission_d:"تقديم منتجات عالية الجودة، وبناء علاقات عمل طويلة الأمد، وتحقيق قيمة حقيقية لعملائنا.",
+    c1_t:"تجار الجملة", c1_d:"كميات كبيرة وتوريد منتظم",
+    c2_t:"تجار التجزئة", c2_d:"تشكيلة متكاملة لمحلك",
+    c3_t:"شركات التشطيبات", c3_d:"كل مستلزمات الموقع من مكان واحد",
+    prod_eyebrow:"المنتجات", prod_title:"كتالوج المنتجات",
+    prod_lead:"الأسعار حسب الكمية ووقت الطلب. أضف الأصناف اللي محتاجها لقائمة عرض السعر وابعتها لنا على واتساب.",
+    search_ph:"ابحث عن صنف… مثلاً شادو أو 12 مم",
+    all:"الكل", items:"صنف",
+    price:"السعر عند الطلب", add:"أضف لعرض السعر", added:"✓ في القائمة",
+    no_results:"مفيش أصناف بالاسم ده. جرّب كلمة تانية أو تواصل معنا.",
+    contact_eyebrow:"تواصل معنا", contact_title:"أرقامنا وبياناتنا",
+    contact_lead:"كلمنا أو ابعت على واتساب لعروض الأسعار والكميات.",
+    phones:"التليفون", whatsapp:"واتساب بيزنس", email:"البريد الإلكتروني", address:"العنوان",
+    address_v:"شارع العجمي، كفر الباشا، المرج، القاهرة، مصر",
+    map:"افتح على الخريطة",
+    copy:"نسخ", call:"اتصال", chat:"محادثة", copied:"تم النسخ",
+    footer_note:"الأسعار تُحدد عند الطلب حسب الكمية",
+    quote_btn:"عرض السعر", quote_title:"قائمة عرض السعر",
+    qty:"الكمية", quote_note_l:"ملاحظات (اختياري): اسم الشركة، المدينة، موعد التسليم",
+    copy_list:"نسخ القائمة",
+    quote_hint:"زر واتساب بيفتح محادثة فيها القائمة جاهزة. لو مفتحش، انسخ القائمة وابعتها على أحد الأرقام.",
+    empty_q:"القائمة فاضية. أضف أصناف من الكتالوج.",
+    msg_head:"السلام عليكم، أرغب في عرض سعر للأصناف التالية:", msg_note:"ملاحظات:"
+  },
+  en:{
+    tagline:"Decoration & Accessories",
+    nav_about:"About", nav_products:"Products", nav_contact:"Contact",
+    hero_eyebrow:"Import · Supply · Trade",
+    hero_title:"Decoration & finishing materials, <span>from the factory to your site</span>",
+    hero_lead:"Royal imports decoration and finishing materials from China and supplies them across the Egyptian market to wholesalers, retailers and finishing companies.",
+    hero_cta1:"Browse products", hero_cta2:"Request a quote",
+    route_title:"How we supply you",
+    r1_t:"Sourced at origin", r1_d:"Products carefully selected from suppliers in China",
+    r2_t:"Imported & stocked", r2_d:"Steady availability in the Egyptian market",
+    r3_t:"Supplied to you", r3_d:"Wholesalers, retailers and finishing companies",
+    about_eyebrow:"About us", about_title:"About Royal",
+    about_p1:"Royal for Decoration & Accessories is a specialized company in importing, supplying, and trading decoration and finishing materials in the Egyptian market.",
+    about_p2:"We focus on providing a wide range of high-quality products, carefully selected to meet the needs of contractors, traders, and professionals in the construction and decoration industry.",
+    about_p3:"Through our international sourcing network and commitment to quality, we aim to deliver reliable products, competitive prices, and excellent customer service.",
+    vision_t:"Our Vision", vision_d:"To become one of the leading suppliers of decoration and finishing accessories in Egypt.",
+    mission_t:"Our Mission", mission_d:"To provide quality products, build long-term business relationships, and deliver value to our customers.",
+    c1_t:"Wholesalers", c1_d:"Large quantities, regular supply",
+    c2_t:"Retailers", c2_d:"A complete range for your shop",
+    c3_t:"Finishing companies", c3_d:"Everything your site needs, from one supplier",
+    prod_eyebrow:"Products", prod_title:"Product catalogue",
+    prod_lead:"Prices depend on quantity and order date. Add the items you need to your quote list and send it to us on WhatsApp.",
+    search_ph:"Search items… e.g. shadow or 12 mm",
+    all:"All", items:"items",
+    price:"Contact for price", add:"Add to quote", added:"✓ In list",
+    no_results:"No items match that search. Try another word or contact us.",
+    contact_eyebrow:"Contact", contact_title:"Get in touch",
+    contact_lead:"Call us or message us on WhatsApp for quotes and quantities.",
+    phones:"Phone", whatsapp:"WhatsApp Business", email:"Email", address:"Address",
+    address_v:"Alagamy Street, Kafr El Basha, El Marg, Cairo, Egypt",
+    map:"Open in Maps",
+    copy:"Copy", call:"Call", chat:"Chat", copied:"Copied",
+    footer_note:"Prices quoted on request, based on quantity",
+    quote_btn:"Quote", quote_title:"Quote request",
+    qty:"Qty", quote_note_l:"Notes (optional): company name, city, delivery date",
+    copy_list:"Copy list",
+    quote_hint:"The WhatsApp buttons open a chat with your list filled in. If nothing opens, copy the list and send it to one of our numbers.",
+    empty_q:"Your list is empty. Add items from the catalogue.",
+    msg_head:"Hello, I would like a quote for the following items:", msg_note:"Notes:"
+  }
+};
+
+const FAM = [
+  {id:"boards", icon:"board",
+   ar:["ألواح أسمنتية","بسماكات 6 و9 و12 مم من ماركتي أكفا وآيان"],
+   en:["Cement boards","6, 9 and 12 mm thicknesses, Akfa and Ayan brands"],
+   items:[
+    {ar:"ألواح أسمنتية 6 مم - أكفا", en:"Cement board 6 mm – Akfa", t:["6 mm","Akfa"]},
+    {ar:"ألواح أسمنتية 6 مم - آيان", en:"Cement board 6 mm – Ayan", t:["6 mm","Ayan"]},
+    {ar:"ألواح أسمنتية 9 مم - أكفا", en:"Cement board 9 mm – Akfa", t:["9 mm","Akfa"]},
+    {ar:"ألواح أسمنتية 9 مم - آيان", en:"Cement board 9 mm – Ayan", t:["9 mm","Ayan"]},
+    {ar:"ألواح أسمنتية 12 مم - أكفا", en:"Cement board 12 mm – Akfa", t:["12 mm","Akfa"]},
+    {ar:"ألواح أسمنتية 12 مم - آيان", en:"Cement board 12 mm – Ayan", t:["12 mm","Ayan"]}
+  ]},
+  {id:"shadow", icon:"profile",
+   ar:["قطاعات الشادو","عادي وليد أبيض وليد أسود، بأوزان خفيف ووسط ومحمل"],
+   en:["Shadow profiles","Standard, white LED and black LED, in light, medium and heavy gauges"],
+   items:[
+    {ar:"شادو عادي خفيف", en:"Standard shadow – light", t:["عادي|Standard","خفيف|Light"]},
+    {ar:"شادو عادي وسط", en:"Standard shadow – medium", t:["عادي|Standard","وسط|Medium"]},
+    {ar:"شادو عادي محمل", en:"Standard shadow – heavy", t:["عادي|Standard","محمل|Heavy"]},
+    {ar:"شادو ليد أبيض وسط", en:"LED shadow white – medium", t:["LED","أبيض|White","وسط|Medium"]},
+    {ar:"شادو ليد أبيض محمل", en:"LED shadow white – heavy", t:["LED","أبيض|White","محمل|Heavy"]},
+    {ar:"شادو ليد أسود وسط", en:"LED shadow black – medium", t:["LED","أسود|Black","وسط|Medium"]},
+    {ar:"شادو ليد أسود محمل", en:"LED shadow black – heavy", t:["LED","أسود|Black","محمل|Heavy"]}
+  ]},
+  {id:"framing", icon:"clip",
+   ar:["قطاعات وإكسسوارات التركيب","مستلزمات تعليق وتقفيل الأسقف والحوائط"],
+   en:["Framing & installation accessories","For hanging and finishing ceilings and walls"],
+   items:[
+    {ar:"جنش", en:"Ganash"},
+    {ar:"عصفورة U", en:"U clip (Asfoura U)", t:["U"]},
+    {ar:"عصفورة L", en:"L clip (Asfoura L)", t:["L"]},
+    {ar:"كورنر بيد", en:"Corner bead"},
+    {ar:"ميتال", en:"Metal"},
+    {ar:"إيندبيد", en:"End bead"},
+    {ar:"أكمون", en:"Akmon"},
+    {ar:"سلك", en:"Wire"},
+    {ar:"فايبر", en:"Fiber"},
+    {ar:"تيش مستورد", en:"Imported Tish", t:["مستورد|Imported"]}
+  ]},
+  {id:"fasteners", icon:"screw",
+   ar:["مسامير ووسائل التثبيت","مسامير وصواميل وفيشر للتثبيت"],
+   en:["Nails & fixings","Nails, nuts and wall plugs"],
+   items:[
+    {ar:"مسمار 25", en:"Nail 25", t:["25"]},
+    {ar:"مسمار 35", en:"Nail 35", t:["35"]},
+    {ar:"مسمار سن بنطة 25 مم", en:"Self-drilling screw 25 mm", t:["25 mm"]},
+    {ar:"تك", en:"Tek"},
+    {ar:"صمولة", en:"Nut"},
+    {ar:"فيشر", en:"Wall plug (Fischer)"}
+  ]},
+  {id:"other", icon:"magnet",
+   ar:["ماجنتك وبلاط","ماجنتك بسماكات 2 و3 مم، وبلاط أملس"],
+   en:["Magnetic strips & tiles","Magnetic in 2 and 3 mm, and smooth tiles"],
+   items:[
+    {ar:"ماجنتك 3مم محمل", en:"Magnetic 3 mm – heavy", t:["3 mm","محمل|Heavy"]},
+    {ar:"ماجنتك 3مم خفيف", en:"Magnetic 3 mm – light", t:["3 mm","خفيف|Light"]},
+    {ar:"ماجنتك 2مم محمل", en:"Magnetic 2 mm – heavy", t:["2 mm","محمل|Heavy"]},
+    {ar:"بلاط أملس", en:"Smooth tiles"}
+  ]}
+];
+
+const ICONS = {
+  board:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 11l8 4 8-4"/><path d="M4 15l8 4 8-4"/></svg>',
+  profile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h18v3H13v5h-2v-5H3z"/><path d="M3 19h18" stroke-dasharray="2 2"/></svg>',
+  clip:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4v12a4 4 0 0 0 4 4h0a4 4 0 0 0 4-4V8"/><path d="M14 8h4V4"/></svg>',
+  screw:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4h10l-2 3H9z"/><path d="M12 7v13"/><path d="M9 10l6 1M9 13l6 1M9 16l6 1"/></svg>',
+  magnet:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3v9a6 6 0 0 0 12 0V3h-4v9a2 2 0 0 1-4 0V3z"/><path d="M6 7h4M14 7h4"/></svg>'
+};
+
+let lang = "ar", filter = "all", query = "";
+const quote = new Map(); // key -> qty
+try{ const s = localStorage.getItem("royal_lang"); if(s==="en"||s==="ar") lang = s; }catch(e){}
+
+const $ = s => document.querySelector(s);
+const tag = (s) => { const p = s.split("|"); return p.length>1 ? (lang==="ar"?p[0]:p[1]) : s; };
+const keyOf = (f,i) => f.id+":"+i;
+const findItem = k => { const [fid,i] = k.split(":"); const f = FAM.find(x=>x.id===fid); return f.items[+i]; };
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function applyLang(){
+  const d = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang==="ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = d[el.dataset.i18n]);
+  document.querySelectorAll("[data-i18n-html]").forEach(el => el.innerHTML = d[el.dataset.i18nHtml]);
+  $("#langBtn").textContent = lang==="ar" ? "English" : "العربية";
+  $("#q").placeholder = d.search_ph;
+  $("#q").setAttribute("aria-label", d.search_ph);
+  renderChips(); renderCatalog(); renderQuote();
+}
+
+function renderChips(){
+  const d = T[lang];
+  const opts = [{id:"all", name:d.all}, ...FAM.map(f=>({id:f.id, name:f[lang][0]}))];
+  $("#chips").innerHTML = opts.map(o => `<button class="chip" type="button" data-f="${o.id}" aria-pressed="${filter===o.id}">${esc(o.name)}</button>`).join("");
+}
+
+function norm(s){ return s.toLowerCase().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/\s+/g," ").trim(); }
+
+function renderCatalog(){
+  const d = T[lang]; const q = norm(query);
+  let html = "", shown = 0;
+  FAM.forEach(f => {
+    if(filter!=="all" && filter!==f.id) return;
+    const rows = f.items.map((it,i)=>({it,i})).filter(({it}) => !q || norm(it.ar+" "+it.en+" "+(it.t||[]).join(" ")).includes(q));
+    if(!rows.length) return;
+    shown += rows.length;
+    html += `<div class="family"><div class="fam-head"><div class="ic">${ICONS[f.icon]}</div><div><h3>${esc(f[lang][0])}</h3><p>${esc(f[lang][1])}</p></div><span class="count">${rows.length} ${d.items}</span></div><div class="grid">`;
+    rows.forEach(({it,i}) => {
+      const k = keyOf(f,i), on = quote.has(k);
+      const tags = (it.t||[]).map(x=>`<span class="tag">${esc(tag(x))}</span>`).join("");
+      html += `<article class="item"><h4>${esc(it[lang])}</h4>${tags?`<div class="tags">${tags}</div>`:""}<div class="row"><span class="price">${d.price}</span><button class="add${on?" on":""}" type="button" data-k="${k}">${on?d.added:d.add}</button></div></article>`;
+    });
+    html += `</div></div>`;
+  });
+  $("#catalog").innerHTML = shown ? html : `<div class="empty">${d.no_results}</div>`;
+}
+
+function buildMsg(){
+  const d = T[lang];
+  let lines = [d.msg_head, ""];
+  let n = 1;
+  quote.forEach((qty,k) => { const it = findItem(k); lines.push(`${n++}. ${it[lang]}${qty?` — ${d.qty}: ${qty}`:""}`); });
+  const note = $("#qnote").value.trim();
+  if(note){ lines.push("", d.msg_note+" "+note); }
+  return lines.join("\n");
+}
+
+function renderQuote(){
+  const d = T[lang];
+  $("#qn").textContent = quote.size;
+  $("#qbar").hidden = quote.size===0;
+  if(!quote.size){ $("#qlist").innerHTML = `<p class="note" style="font-size:14px">${d.empty_q}</p>`; }
+  else{
+    let h = "";
+    quote.forEach((qty,k) => {
+      const it = findItem(k);
+      h += `<div class="q-item"><span>${esc(it[lang])}</span><input type="text" inputmode="numeric" id="qty-${k.replace(":","-")}" data-qk="${k}" value="${esc(qty)}" placeholder="${d.qty}" aria-label="${d.qty}"><button type="button" data-rm="${k}" aria-label="Remove">×</button></div>`;
+    });
+    $("#qlist").innerHTML = h;
+  }
+  updateLinks();
+}
+function updateLinks(){
+  const m = encodeURIComponent(buildMsg());
+  $("#send1").href = "https://wa.me/201104858994?text="+m;
+  $("#send2").href = "https://wa.me/201104858996?text="+m;
+}
+
+let toastT;
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.hidden=false; clearTimeout(toastT); toastT=setTimeout(()=>t.hidden=true,1800); }
+function copyText(txt){
+  const done = () => toast(T[lang].copied);
+  try{
+    navigator.clipboard.writeText(txt).then(done).catch(()=>fallbackCopy(txt,done));
+  }catch(e){ fallbackCopy(txt,done); }
+}
+function fallbackCopy(txt,done){
+  const ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); done(); }catch(e){}
+  ta.remove();
+}
+
+function openDrawer(open){ $("#drawer").hidden = !open; $("#shade").hidden = !open; if(open) $("#dClose").focus(); }
+
+$("#langBtn").addEventListener("click", () => { lang = lang==="ar"?"en":"ar"; try{localStorage.setItem("royal_lang",lang)}catch(e){} applyLang(); });
+$("#chips").addEventListener("click", e => { const b=e.target.closest(".chip"); if(!b) return; filter=b.dataset.f; renderChips(); renderCatalog(); });
+$("#q").addEventListener("input", e => { query=e.target.value; renderCatalog(); });
+$("#catalog").addEventListener("click", e => {
+  const b=e.target.closest(".add"); if(!b) return;
+  const k=b.dataset.k; if(quote.has(k)) quote.delete(k); else quote.set(k,"");
+  renderCatalog(); renderQuote();
+});
+$("#qbar").addEventListener("click", ()=>openDrawer(true));
+$("#dClose").addEventListener("click", ()=>openDrawer(false));
+$("#shade").addEventListener("click", ()=>openDrawer(false));
+document.addEventListener("keydown", e => { if(e.key==="Escape" && !$("#drawer").hidden) openDrawer(false); });
+$("#qlist").addEventListener("input", e => { const k=e.target.dataset.qk; if(k){ quote.set(k,e.target.value); updateLinks(); } });
+$("#qlist").addEventListener("click", e => { const k=e.target.dataset.rm; if(k){ quote.delete(k); renderQuote(); renderCatalog(); if(!quote.size) openDrawer(false); } });
+$("#qnote").addEventListener("input", updateLinks);
+$("#copyList").addEventListener("click", ()=>copyText(buildMsg()));
+document.addEventListener("click", e => { const b=e.target.closest("[data-copy]"); if(b) copyText(b.dataset.copy); });
+
+applyLang();
+</script>
+
+</body>
+</html>
